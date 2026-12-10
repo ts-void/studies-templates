@@ -40,6 +40,8 @@
     stroke: 0.5pt + gray,
     inset: 6pt,
     fill: luma(245),
-    text(fill: gray.darken(20%))[#alt]
+    text(size: 24pt, fill: gray.darken(20%))[#alt]
   )
 }
+
+#let todo(body) = highlight(fill: rgb("#ffbba0"), body)

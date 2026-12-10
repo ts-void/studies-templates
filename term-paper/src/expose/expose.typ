@@ -26,9 +26,13 @@ Der Titel der Arbeit lautet:
 
 == Sprache
 
+#todo[Klären, ob Betreuer*in den Genderhinweis überhaupt möchte!]
+Der Autor ist bestrebt in einer möglichst geschlechtsneutralen Sprache zu schreiben.
+Wo dies dem Lesefluss nicht zuträglich ist, greift er auf das generische Maskulinum zurück, wobei die männliche Form der Substantive und Pronomen verwendet wird, um sowohl Männer als auch Frauen und andere Geschlechter zu bezeichnen.
+
 == Zitierung
 
-Beispiel einer Zitierung @mustermann2024
+Der Autor verwendet die Chicago Zitiermethode, da die Fußnoten seiner Auffassung nach dem Lesefluss zuträglicher sind.
 
 = Vorläufige Gliederung
 

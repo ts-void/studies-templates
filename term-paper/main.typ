@@ -99,9 +99,7 @@
     Telefon: #phone
 
     E-Mail: #email
-
     #v(1em)
-
     *Prüfer/in:* #examiner
 
     #v(1em)
@@ -150,9 +148,20 @@
 
 // ---------------------------- Literaturverzeichnis
 #pagebreak()
-#bibliography(
-  "literature.bib",
-  title: "Literaturverzeichnis",
-  style: "chicago-shortened-notes",
-  full: is_expose,
-)
+
+#if is_expose [
+  #bibliography(
+    "literature.bib",
+    title: "Quellen",
+    style: "chicago-shortened-notes",
+    full: true,
+  )
+] else [
+  #bibliography(
+    "literature.bib",
+    title: "Literaturverzeichnis",
+    style: "chicago-shortened-notes"
+  )
+]
+
+
